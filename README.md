@@ -1,38 +1,57 @@
-# Gael Lira - Personal Projects
+<div align="center">
 
-Hi there! I'm Gael Lira, a 19-year-old university student who is passionate about programming and always striving to improve my skills. I am still in the learning process, and there's a lot more for me to discover. However, I am committed to giving my best in every project I undertake and pushing myself to grow and overcome challenges. The projects you’ll find here reflect that journey, where I apply the knowledge I gain both in and outside of the classroom.
+<h1>Hi, I'm Gael</h1>
 
-## About Me
-- **Name:** Gael Lira
-- **Age:** 19 years
-- **Profession:** Student | Aspiring Developer
+<p>
+  <strong>Computer Systems Engineering Student</strong> &nbsp;·&nbsp; <strong>Aspiring Software Developer</strong>
+</p>
 
-Currently, I am studying computer systems engineering gaining knowledge on various aspects of software development, algorithms, and problem-solving. While I’m still learning and have a long way to go, I am excited about what lies ahead and dedicated to improving every day. 
+<p>
+  <em>Building software across university coursework and personal projects — learning and evolving with every repository.</em>
+</p>
 
-Beyond my academic work, I dedicate time to creating personal projects to deepen my understanding of programming, and I always strive to push the boundaries of what I can achieve. 
+</div>
 
-## My Interests
-- Software development
-- Web development (Frontend and Backend)
-- Algorithms and Data Structures
-- Open Source projects
-- Artificial Intelligence
+---
 
-## Projects
-Here on my GitHub, I share the personal projects I've worked on outside my academic curriculum. While they are a reflection of what I’ve learned so far, they also represent the areas I am still working to improve. Each project is a step in my journey of continuous learning. 
+### About
 
-I am always open to feedback, collaboration, and suggestions for improvement, as I believe we can all learn from each other.
+I'm a 21-year-old **Computer Systems Engineering** student passionate about programming, software design, and solving problems through code.
 
-## Technologies I Use
-- JavaScript (Node.js, Frontend, and Backend)
-- Python
-- HTML/CSS
-- Git & GitHub for version control
+This profile brings together the projects I've built along the way — both from my **university degree** and my **own independent initiatives**. Every repository is part of my journey to sharpen my engineering skills, explore new technologies, and turn ideas into functional software.
 
+### Focus Areas
 
-## How to Get in Touch
-If you want to connect, ask questions, or collaborate, feel free to contact me:
-- **Email:** gaelvl115@outlook.com
+| Area | Focus |
+| :--- | :--- |
+| **Software Development** | Writing clean, practical, and maintainable code |
+| **Web Development** | Building full-stack applications across Frontend & Backend |
+| **Algorithms & Data Structures** | Strengthening problem-solving, logic, and efficiency |
+| **Artificial Intelligence** | Exploring intelligent systems and modern AI concepts |
+| **Open Source** | Learning from the community and collaborating on shared projects |
 
+### Tech Stack
 
-Thank you for taking a look at my work! Although there’s still much for me to learn, I am excited for the journey ahead and committed to continuously improving. Let’s grow together! 😊
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-18181B?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-18181B?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=4B8BBE" alt="Python" />
+  <img src="https://img.shields.io/badge/HTML5-18181B?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS-18181B?style=for-the-badge&logo=css&logoColor=A78BFA" alt="CSS" />
+  <img src="https://img.shields.io/badge/Git-18181B?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+</p>
+
+---
+
+<div align="center">
+
+<h3>Get in Touch</h3>
+
+<p>Always open to feedback, collaboration, and new ideas.</p>
+
+<a href="mailto:gaelvl115@outlook.com">
+  <img src="https://img.shields.io/badge/Email-gaelvl115%40outlook.com-18181B?style=for-the-badge&labelColor=27272A" alt="Email" />
+</a>
+
+</div>
